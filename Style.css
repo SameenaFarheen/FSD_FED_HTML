@@ -1,0 +1,75 @@
+/*group of webpage*/
+
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial,  sans-serif;
+    font-size: 14px;
+}
+/*header*/
+header{
+    background-color: chartreuse;
+    text-align:center;
+    padding: 20px;
+}
+header h1{
+    margin:0;
+    font-size:24px;
+}
+/*navagition*/
+nav{
+    background-color:darkslategrey;
+    text-align:center;
+    padding:12px;
+}
+nav a{
+    margin:0 10px;
+    background-color:lightsalmon;
+    text-decoration:underline;
+    font-size:12px;
+}
+
+main{
+    padding:20px;
+}
+    
+section{
+    background-color:lightcoral;
+    padding:20px;
+    margin-bottom:5px;
+}
+
+article{
+    background-color:cyan;
+    padding:19px;
+    margin-bottom:18px;
+
+}
+
+aside{
+    background-color:lightsalmon;
+    padding:19px;
+    margin-bottom:18px;
+    }
+
+    h2{
+        font-size:20px;
+        margin-top:0;
+
+    }
+
+    p{
+        font-size:14px;
+    }
+
+    footer{
+        background-color:darkslategrey;
+        text-align:center;
+        padding:12px;
+    }
+
+    footer p{
+        margin:0;
+        background-color:lightgreen;
+        padding:20px;
+    }
